@@ -1,0 +1,110 @@
+body {
+	background-color: #FFEABB; 
+	color: rgb(50,50,50);
+	font-family: "Lora", serif;
+	font-size: 20px;
+	font-weight: lighter;
+}
+
+h1, h2, h3 { 
+    font-family: "Fjalla One", sans-serif;
+    
+}
+h1 {
+	color: #FE81D4;
+	font-size: 32px;
+	font-weight: 400;
+
+
+}
+h2 {
+	color: #FBC3C1;
+
+}
+
+a {
+	font-family: "Fjalla One", sans-serif;
+	text-decoration: none;
+	color: grey;
+	font-weight: 400;
+	font-size: 16px;
+
+
+}
+a:hover {
+	color: black;
+}
+.container {
+	width: 700px;
+	margin: 40px auto;
+}
+
+@media (max-width: 760px) {
+	.container {
+		width: 600px;
+
+	}
+}
+
+
+@media (max-width: 500px) {
+	.container {
+		width: 400px;
+
+	}
+}
+
+.card-white {
+  margin: 20px 0px;
+  background-color: white;
+  padding: 40px;
+  border-radius: 6px;
+  box-shadow: 0px 10px 30px rgba(0, 0, 0, 0.1);
+  text-align: center;
+ }
+
+.img-circle {
+  border-radius: 50%;
+  display: block;
+  margin: 20px auto;
+  max-width: 200px;
+ 
+}
+
+.btn-blue {
+	background-color: grey;
+	color: white;
+	padding: 15px 20px;
+	border-radius: 6px;
+
+
+}
+
+.btn-blue:hover {
+	background-color: black;
+	color: white;
+}
+
+.list-inline { 
+	list-style: none;
+	padding-left: Opx;
+
+ }
+
+.list-inline li {
+	display: inline;
+	padding: 10px;
+
+}
+
+.list-inline a {
+  font-size: 70px;
+  color: grey;
+}
+.list-inline a:hover {
+  color: black;
+}
+#introduction p {
+	margin-bottom: 40px;
+
+}
